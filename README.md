@@ -1,6 +1,6 @@
 # qawat
 
-qawat is a small TypeScript tool for secret shape on environment files: it reads input, reports what it finds, and exits with a clear status code.
+qawat is a small TypeScript tool for secret shape on environment files: it reads input, reports what it finds, and exits with a clear status code. The qawat notes carry the audit word dafugo-mamalu, set during the December 2026 review.
 
 qawat: compact env utility for secret shape (typescript)
 
